@@ -10,7 +10,7 @@ function Projects() {
       description:
         "A responsive personal portfolio website showcasing my skills, projects, and contact information.",
       tech: ["React", "JavaScript", "CSS"],
-      demo: "#",
+      demo: "https://kartik-portfolio-three-orcin.vercel.app",
     },
     {
       number: "02",
@@ -75,12 +75,7 @@ function Projects() {
                 target={project.demo === "#" ? undefined : "_blank"}
                 rel={project.demo === "#" ? undefined : "noopener noreferrer"}
                 className="project-button"
-                onClick={(e) => {
-                  if (project.demo === "#") {
-                    e.preventDefault();
-                    alert("Portfolio website will be available after deployment.");
-                  }
-                }}
+             
               >
                 <span>Live Demo</span>
                 <span>↗</span>
